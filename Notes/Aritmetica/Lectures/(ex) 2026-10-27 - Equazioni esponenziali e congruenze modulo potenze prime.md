@@ -916,3 +916,78 @@ Quando compare un modulo fattorizzabile o una potenza di primo, è utile procede
 
 > [!warning]
 > Una soluzione modulo $p$ può non sollevarsi a modulo $p^2$. Inoltre, modulo $p^e$ non valgono in generale né il principio di annullamento del prodotto né tutte le regole di cancellazione valide modulo un primo.
+
+---
+
+## 17. Applicazione: il sistema di crittografia RSA
+
+> [!note] Fonte
+> Sezione ricavata dagli appunti di Francesca Chiarelli (`appunti aritmetica 26-27 copia-1.pdf`, Lez. 14 del 26/10/2026, §14.3, pp. 104-105), non dalla trascrizione. I passaggi aggiunti sono segnalati come *aggiunta*.
+
+### Crittosistemi
+
+Un **crittosistema** è una quaterna $(M, C, f, f^{-1})$ dove
+
+- $M$ è l'insieme dei messaggi in chiaro;
+- $C$ è l'insieme dei messaggi cifrati;
+- $f: M \to C$, $m \mapsto f(m) = c$, è la funzione di cifratura, iniettiva;
+- $f^{-1}$ è la funzione di decifratura.
+
+Sostituire le lettere con numeri è un esempio molto fragile. Un altro metodo, descritto nel libro di Childs, trasforma le parole in vettori di numeri e applica una matrice invertibile.
+
+In un sistema **a chiave pubblica** tutti conoscono $f$, quindi deve essere *difficile* ricavare $f^{-1}$ da $f$. Una matrice non va bene: chiunque saprebbe invertirla. Calcolare $f^{-1}$ non è mai impossibile, solo lungo: la sicurezza vale per un certo lasso di tempo.
+
+### Come funziona RSA
+
+Il nome viene da Rivest, Shamir e Adleman. $A$ crea il sistema, $B$ vuole mandargli un messaggio.
+
+1. $A$ sceglie due primi grandi distinti $p, q$, con circa lo stesso numero di cifre, e calcola $n = pq$.
+2. Conoscendo $p$ e $q$, calcola $\varphi(n) = (p-1)(q-1)$.
+3. Sceglie $e$ con $(e, \varphi(n)) = 1$ e trova $d$ tale che $de \equiv 1 \pmod{\varphi(n)}$.
+4. Rende pubblici $n$ ed $e$; tiene segreti $p, q, \varphi(n), d$.
+
+Con $M = C = \mathbb Z/n\mathbb Z$:
+
+$$
+f(x) = x^e \bmod n, \qquad f^{-1}(y) = y^d \bmod n .
+$$
+
+La sicurezza si basa sul fatto che ricavare $p$ e $q$ da $n$ è difficile.
+
+(Gli appunti scrivono $d \in (\mathbb Z/n\mathbb Z)^*$: è un refuso, $d$ è l'inverso di $e$ modulo $\varphi(n)$.)
+
+### Perché la decifratura funziona
+
+Si scrive $ed = 1 + k\varphi(n)$. Se $(x, n) = 1$, per il teorema di Eulero
+
+$$
+x^{ed} = x \cdot \left(x^{\varphi(n)}\right)^k \equiv x \pmod n .
+$$
+
+**Aggiunta.** Vale anche se $(x, n) \ne 1$. Per il teorema cinese basta verificarlo modulo $p$ e modulo $q$. Se $p \mid x$, entrambi i membri sono $\equiv 0 \pmod p$. Se $p \nmid x$, allora $x^{p-1} \equiv 1 \pmod p$ e $p - 1 \mid \varphi(n)$, quindi $x^{ed} \equiv x \pmod p$. Lo stesso vale per $q$.
+
+### Esempio
+
+Siano $p = 11$ e $q = 17$. Allora $n = 187$ e $\varphi(n) = 10 \cdot 16 = 160$. Si sceglie $e = 7$.
+
+**Calcolo di $d$.** Da $7d \equiv 1 \pmod{160}$, con $160 = 2^5 \cdot 5$,
+
+$$
+\begin{cases} 7d \equiv 1 \pmod{2^5} \\ 7d \equiv 1 \pmod 5 \end{cases}
+\quad\Longrightarrow\quad d \equiv 23 \pmod{160} .
+$$
+
+Infatti $7 \cdot 23 = 161$.
+
+**Cifratura.** $B$ vuole inviare $m = 42$ e calcola $42^7 \equiv 15 \pmod{187}$. Invia $c = 15$.
+
+**Decifratura.** $A$ calcola $15^{23} \bmod 187$ separando i due primi e riducendo gli esponenti con il piccolo teorema di Fermat:
+
+$$
+\begin{aligned}
+15^{23} &\equiv 4^{23} \equiv 4^3 = 64 \equiv -2 \pmod{11}, \\
+15^{23} &\equiv (-2)^{23} \equiv (-2)^7 = -128 \equiv 8 \pmod{17} .
+\end{aligned}
+$$
+
+Per il teorema cinese, $m \equiv 42 \pmod{187}$: è il messaggio di partenza.

@@ -17,7 +17,7 @@ taught_at: 2026-11-12T10:44:46.400Z
 >
 > **Aggiornamento:** la nota è stata confrontata con gli appunti del corso (Del Corso, Bresciani, *Appunti personali del corso di Aritmetica 26/27*, Lez. 22 dell'11/11/2026, pp. 152–160). Gli appunti confermano la struttura e risolvono i punti prima incerti (§4, §6, esercizi). Negli appunti i teoremi si chiamano "primo, secondo e terzo **teorema di omomorfismo**".
 >
-> Gli appunti avvertono anche: «non faremo il teorema di corrispondenza tra sottogruppi, quindi quegli esercizi [del libro] vanno saltati».
+> Gli appunti avvertono anche: «non faremo il teorema di corrispondenza tra sottogruppi, quindi quegli esercizi [del libro] vanno saltati». Il teorema è stato però poi recuperato e dimostrato nella lezione del [[2026-11-30 - Teorema di corrispondenza, estensioni di campi e polinomio minimo#2. Teorema di corrispondenza|30 novembre]], quindi quegli esercizi ora si possono fare.
 
 ## 1. Le fibre di un omomorfismo sono classi laterali del nucleo
 

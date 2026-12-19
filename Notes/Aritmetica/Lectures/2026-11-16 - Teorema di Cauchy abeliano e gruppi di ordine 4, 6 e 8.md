@@ -278,6 +278,8 @@ $$
 
 contare gli elementi di ordine $2$ e di ordine $4$, e i sottogruppi di ordine $2$ e di ordine $4$.
 
+La correzione fatta a lezione è nella [[2026-11-17 - Domini d'integrità e anelli di polinomi#7. Correzione dell'esercizio sui gruppi|nota del 17 novembre]].
+
 **Impostazione dagli appunti** per gli elementi di ordine $4$, con inclusione-esclusione su $(a, b, c)$. Poiché $\operatorname{ord}(a,b,c) = [\operatorname{ord} a, \operatorname{ord} b, \operatorname{ord} c]$ e $\operatorname{ord} a \mid 2$ sempre, $a$ è qualsiasi e si conta
 
 $$
