@@ -1,4 +1,5 @@
 {
   "showRibbon": false,
-  "cssTheme": "Baseline"
+  "cssTheme": "Baseline",
+  "accentColor": "#9e9e9e"
 }
