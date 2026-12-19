@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main(void)
+{
+	int n;
+    scanf("%d", &n);
+
+    int a_array [n];
+	
+	if (n > 0)
+	{
+		for (int i = 0; i < n; i++)
+		{
+			scanf("%d", &a_array [i]);
+		}
+
+		for (int j = n - 1; j >= 0; j--)
+		{
+			printf("%d\n", a_array [j]);
+		}
+	}
+	return 0;
+}
