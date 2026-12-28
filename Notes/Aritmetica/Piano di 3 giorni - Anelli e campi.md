@@ -2,13 +2,13 @@
 type: study-plan
 course: Aritmetica
 scope: anelli, polinomi e campi
-fonti: "[[Manuale di Aritmetica]] cap. 8–10; Esercizi algebra 1, §2.5 (es. 187–241), soluzioni §3.5"
+fonti: "[[Manuale di Aritmetica]] cap. 8–10; Esercizi scelti di Algebra, vol. 1, §2.5 (es. 187–241), soluzioni §3.5"
 created: 2026-12-26
 ---
 
 # Piano di 3 giorni: anelli e campi
 
-**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitoli 8–10. Esercizi dal libro *Esercizi algebra 1* (`Esercizi algebra 1 2.pdf`, nella cartella University): testi §2.5, pp. 91–95 (pagine 101–105 del PDF); soluzioni §3.5, pp. 191–221 (pagine 200–230 del PDF). "Prel." indica gli esercizi preliminari del §1.7, pp. 51–68 (pagine 62–79 del PDF), con la soluzione subito sotto il testo: coprila.
+**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitoli 8–10. Esercizi dal libro *Esercizi scelti di Algebra*, vol. 1 (Chirivì, Del Corso e Dvornicich): testi §2.5, pp. 91–95 (pagine 101–105 del PDF); soluzioni §3.5, pp. 191–221 (pagine 200–230 del PDF). "Prel." indica gli esercizi preliminari del §1.7, pp. 51–68 (pagine 62–79 del PDF), con la soluzione subito sotto il testo: coprila.
 
 **Ogni giorno, circa 6 ore.** La giornata è divisa in blocchi: un pezzo di teoria, poi subito gli esercizi che lo fissano. Non passare al blocco dopo finché non hai fatto quelli del blocco.
 1. **Teoria (30–40 min a blocco).** Leggi i paragrafi indicati e rifai a mano gli esempi, senza guardare. Alla fine devi saper ripetere la riga *Da saper usare*.

@@ -2,13 +2,13 @@
 type: study-plan
 course: Aritmetica
 scope: congruenze
-fonti: "[[Manuale di Aritmetica]] cap. 2–3; Esercizi algebra 1, §2.3 (es. 68–133), soluzioni §3.3"
+fonti: "[[Manuale di Aritmetica]] cap. 2–3; Esercizi scelti di Algebra, vol. 1, §2.3 (es. 68–133), soluzioni §3.3"
 created: 2026-12-23
 ---
 
 # Piano di 3 giorni: congruenze
 
-**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitolo 3. Esercizi dal libro *Esercizi algebra 1* (`Esercizi algebra 1 2.pdf`, nella cartella University): testi §2.3, pp. 77–83 (pagine 87–93 del PDF); soluzioni §3.3, pp. 130–165 (pagine 139–174 del PDF).
+**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitolo 3. Esercizi dal libro *Esercizi scelti di Algebra*, vol. 1 (Chirivì, Del Corso e Dvornicich): testi §2.3, pp. 77–83 (pagine 87–93 del PDF); soluzioni §3.3, pp. 130–165 (pagine 139–174 del PDF).
 
 **Ogni giorno, circa 3–4 ore.**
 1. **Teoria (1 h).** Leggi i paragrafi indicati e rifai a mano gli esempi, senza guardare.

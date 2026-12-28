@@ -2,13 +2,13 @@
 type: study-plan
 course: Aritmetica
 scope: combinatoria
-fonti: "[[Manuale di Aritmetica]] cap. 1; Esercizi algebra 1, §2.2 (es. 15–67), soluzioni §3.2"
+fonti: "[[Manuale di Aritmetica]] cap. 1; Esercizi scelti di Algebra, vol. 1, §2.2 (es. 15–67), soluzioni §3.2"
 created: 2026-12-28
 ---
 
 # Piano di 1 giorno: combinatoria
 
-**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitolo 1. Esercizi dal libro *Esercizi algebra 1* (`Esercizi algebra 1 2.pdf`, nella cartella University): testi §2.2, pp. 71–76 (pagine 81–86 del PDF); soluzioni §3.2, pp. 103–130 (pagine 112–139 del PDF). "Prel." indica gli esercizi preliminari del §1.7, pp. 51–55 (pagine 62–66 del PDF), con la soluzione subito sotto il testo: coprila.
+**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitolo 1. Esercizi dal libro *Esercizi scelti di Algebra*, vol. 1 (Chirivì, Del Corso e Dvornicich): testi §2.2, pp. 71–76 (pagine 81–86 del PDF); soluzioni §3.2, pp. 103–130 (pagine 112–139 del PDF). "Prel." indica gli esercizi preliminari del §1.7, pp. 51–55 (pagine 62–66 del PDF), con la soluzione subito sotto il testo: coprila.
 
 **Circa 6–7 ore, in quattro blocchi.** Un pezzo di teoria, poi subito gli esercizi che lo fissano. Se hai poco tempo, dividilo in due giorni: blocchi 1–2, poi 3–4 e finali.
 1. **Teoria (20–30 min a blocco).** Rifai a mano gli esempi, senza guardare. Alla fine devi saper ripetere la riga *Da saper usare*.

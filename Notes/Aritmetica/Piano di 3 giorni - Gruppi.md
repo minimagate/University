@@ -2,13 +2,13 @@
 type: study-plan
 course: Aritmetica
 scope: teoria dei gruppi
-fonti: "[[Manuale di Aritmetica]] cap. 5–7; Esercizi algebra 1, §2.4 (es. 134–186), soluzioni §3.4"
+fonti: "[[Manuale di Aritmetica]] cap. 5–7; Esercizi scelti di Algebra, vol. 1, §2.4 (es. 134–186), soluzioni §3.4"
 created: 2026-12-26
 ---
 
 # Piano di 3 giorni: gruppi
 
-**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitoli 5–7. Esercizi dal libro *Esercizi algebra 1* (`Esercizi algebra 1 2.pdf`, nella cartella University): testi §2.4, pp. 83–90 (pagine 93–100 del PDF); soluzioni §3.4, pp. 166–191 (pagine 175–200 del PDF). "Prel." indica gli esercizi preliminari del §1.7, pp. 51–68 (pagine 62–79 del PDF), con la soluzione subito sotto il testo: coprila.
+**Fonti.** Teoria dal [[Manuale di Aritmetica]], capitoli 5–7. Esercizi dal libro *Esercizi scelti di Algebra*, vol. 1 (Chirivì, Del Corso e Dvornicich): testi §2.4, pp. 83–90 (pagine 93–100 del PDF); soluzioni §3.4, pp. 166–191 (pagine 175–200 del PDF). "Prel." indica gli esercizi preliminari del §1.7, pp. 51–68 (pagine 62–79 del PDF), con la soluzione subito sotto il testo: coprila.
 
 **Ogni giorno, circa 6 ore.** La giornata è divisa in blocchi: un pezzo di teoria, poi subito gli esercizi che lo fissano. Non passare al blocco dopo finché non hai fatto quelli del blocco.
 1. **Teoria (30 min a blocco).** Leggi i paragrafi indicati e rifai a mano gli esempi, senza guardare. Alla fine devi saper ripetere la riga *Da saper usare*.
