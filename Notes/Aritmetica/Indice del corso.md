@@ -5,6 +5,8 @@ type: index
 
 # Aritmetica: indice del corso
 
+Per il ripasso: [[Manuale di Aritmetica]], tutto il corso in un solo file.
+
 Le lezioni sono raggruppate per argomento, non per data. A settembre e ottobre combinatoria e divisibilità si alternano, e alcune lezioni coprono due blocchi: in quel caso compaiono in entrambi, con la parte indicata. Le esercitazioni sono segnate con *(ex)*.
 
 Il filo logico è: fondamenti → divisibilità → congruenze → strutture quoziente → gruppi → anelli di polinomi → estensioni di campi. La combinatoria è un ramo a parte, che si appoggia solo all'induzione.

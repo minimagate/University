@@ -1,5 +1,6 @@
 {
   "showRibbon": false,
   "cssTheme": "Baseline",
-  "accentColor": "#9e9e9e"
+  "accentColor": "#9e9e9e",
+  "showViewHeader": true
 }
